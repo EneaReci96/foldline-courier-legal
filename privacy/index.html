@@ -1,126 +1,128 @@
 <!doctype html>
-<html lang="it">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Foldline Courier — Privacy</title>
+<title>Foldline Courier, privacy | Reci Technologies</title>
+<meta name="theme-color" content="#07204a">
+<link rel="icon" href="../icona.png">
 <style>
-	:root {
-		--paper: #f4ecdc;
-		--ink: #2b2a27;
-		--soft: #6b6457;
-		--rule: #d8ccb4;
-		--accent: #a3532b;
-	}
-	@media (prefers-color-scheme: dark) {
-		:root {
-			--paper: #1f1d1a;
-			--ink: #ece4d4;
-			--soft: #b3aa98;
-			--rule: #3c372f;
-			--accent: #e0905f;
-		}
-	}
-	html { background: var(--paper); }
-	body {
-		margin: 0 auto;
-		max-width: 44rem;
-		padding: 2rem 1rem 4rem;
-		color: var(--ink);
-		background: var(--paper);
-		font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-	}
-	h1 { font-size: 1.6rem; line-height: 1.25; margin: 0 0 0.25rem; }
-	h2 { font-size: 1.15rem; margin: 2rem 0 0.5rem; }
-	p, li { margin: 0.4rem 0; }
-	ul { padding-left: 1.25rem; }
-	.date { color: var(--soft); margin: 0 0 1.5rem; }
-	nav a, a { color: var(--accent); }
-	nav { margin-bottom: 1.5rem; }
-	hr { border: 0; border-top: 1px solid var(--rule); margin: 3rem 0; }
+@font-face{font-family:Barlow;font-weight:400;font-display:swap;src:url(../caratteri/barlow-400.woff) format("woff")}
+@font-face{font-family:Barlow;font-weight:700;font-display:swap;src:url(../caratteri/barlow-700.woff) format("woff")}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#edf3fc;color:#07204a;font:400 1.125rem/1.6 Barlow,"Segoe UI",system-ui,sans-serif}
+a{color:#1b56b4;text-underline-offset:3px;overflow-wrap:anywhere}
+:focus-visible{outline:3px solid #ffb22e;outline-offset:3px;border-radius:4px}
+.largo{width:min(820px,100% - 40px);margin-inline:auto}
+.testata{background:radial-gradient(70% 130% at 88% 100%,#1b56b4 0,rgb(27 86 180/0) 100%),#07204a;color:#fff;padding:22px 0 44px}
+.testata a{color:#fff}
+.barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 28px}
+.firma{display:flex;align-items:center;gap:11px;text-decoration:none;font-size:1.3rem;letter-spacing:-.02em;white-space:nowrap}
+.firma svg{width:42px;height:auto}
+.lingue{display:flex;gap:8px}
+.lingue a{border:2px solid #2b5aa6;border-radius:999px;padding:5px 15px;font-size:1rem;text-decoration:none}
+.lingue a[aria-current]{background:#fff;border-color:#fff;color:#07204a;font-weight:700}
+.gioco{display:flex;align-items:center;gap:22px;margin-top:40px}
+.gioco img{width:92px;height:92px;border-radius:21px;flex:none}
+h1{margin:0;font-weight:700;font-size:clamp(2rem,6.2vw,3.3rem);line-height:1;letter-spacing:-.03em;text-wrap:balance}
+.gioco p{margin:8px 0 0;color:#b3c9ea}
+.pagine{display:flex;gap:26px;margin-top:32px;font-weight:700}
+.pagine a{text-decoration:none;padding-bottom:5px}
+.pagine a[aria-current]{border-bottom:3px solid #ffb22e}
+main{padding:44px 0 64px}
+h2{margin:46px 0 10px;font-weight:700;font-size:1.65rem;line-height:1.15;letter-spacing:-.02em}
+h3{margin:30px 0 8px;font-weight:700;font-size:1.22rem;line-height:1.25}
+main section>:first-child{margin-top:0}
+p,ul,ol{margin:12px 0}
+ul,ol{padding-left:1.3em}
+li{margin:7px 0}
+.data{color:#435c85}
+.scrivi{margin:22px 0 26px}
+.scrivi a{display:inline-block;background:#ffb22e;color:#07204a;font-weight:700;text-decoration:none;border-radius:999px;padding:13px 26px;font-size:1.15rem}
+.tabella{overflow-x:auto;margin:18px 0}
+table{border-collapse:collapse;width:100%;min-width:480px;font-size:1.02rem;line-height:1.45}
+th,td{text-align:left;vertical-align:top;padding:11px 16px 11px 0;border-bottom:1px solid #c3d4ee}
+th{border-bottom:2px solid #07204a}
+code{font-family:ui-monospace,Consolas,monospace;font-size:.88em}
+footer{background:#07204a;color:#b3c9ea;padding:40px 0 52px}
+footer a{color:#fff}
+footer h2{margin:0 0 16px;color:#fff;font-size:1.3rem}
+footer dl{margin:0;display:grid;grid-template-columns:minmax(6.5em,max-content) 1fr;gap:7px 26px}
+footer dd{margin:0;color:#fff}
+footer p{margin:22px 0 0}
+[hidden]{display:none!important}
+@media(max-width:480px){.gioco{gap:16px;margin-top:30px}.gioco img{width:70px;height:70px;border-radius:16px}footer dl{grid-template-columns:1fr;gap:0}footer dd{margin-bottom:10px}}
 </style>
 </head>
 <body>
-
-<nav><a href="#it">Italiano</a> · <a href="#en">English</a> · <a href="../">Assistenza / Support</a></nav>
-
-<section id="it" lang="it">
-<h1>Foldline Courier — Informativa sulla privacy</h1>
-<p class="date">Ultimo aggiornamento: 21 novembre 2026</p>
-
+<header class="testata"><div class="largo">
+<div class="barra"><a class="firma" href="https://www.recitechnologies.it/giochi"><svg viewBox="0 0 54 34" aria-hidden="true"><rect x="1.5" y="6.5" width="20" height="21" rx="3" fill="none" stroke="#fff" stroke-width="3"/><rect x="31" y="5" width="22" height="24" rx="3" fill="#fff"/><path d="M21 17h7" stroke="#ffb22e" stroke-width="3.4" stroke-linecap="round"/><path d="M26 12.5l5 4.5-5 4.5" fill="none" stroke="#ffb22e" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Reci</b> Technologies</span></a>
+<nav class="lingue" aria-label="Lingua / Language"><a href="#it" data-scegli="it" lang="it">Italiano</a><a href="#en" data-scegli="en" lang="en">English</a></nav></div>
+<div class="gioco"><img src="../icona.png" alt="" width="92" height="92">
+<div><div lang="it" data-lingua="it"><h1>Informativa sulla privacy</h1><p>Foldline Courier, il rompicapo della mappa che si piega</p></div>
+<div lang="en" data-lingua="en"><h1>Privacy policy</h1><p>Foldline Courier, the puzzle where the map folds</p></div></div></div>
+<nav class="pagine" lang="it" data-lingua="it"><a href="../" data-porta="../">Assistenza</a><a href="./" data-porta="./" aria-current="page">Privacy</a></nav>
+<nav class="pagine" lang="en" data-lingua="en"><a href="../" data-porta="../">Support</a><a href="./" data-porta="./" aria-current="page">Privacy</a></nav>
+</div></header>
+<main class="largo">
+<section id="it" lang="it" data-lingua="it">
+<p class="data">Ultimo aggiornamento: 24 dicembre 2026</p>
 <p>Foldline Courier è un gioco di Reci Technologies, per iPhone, iPad e Android. <strong>Progressi e impostazioni sono salvati sul dispositivo.</strong> I contributi facoltativi passano dallo store del dispositivo.</p>
-
 <h2>Che cosa non fa il gioco</h2>
-<ul>
-	<li>Si gioca offline. Il negozio usa la connessione per mostrare i prezzi e gestire i contributi facoltativi.</li>
-	<li>Non ha account, pubblicità o statistiche d'uso.</li>
-	<li>Non chiede la posizione, i contatti, la fotocamera, il microfono o i file del dispositivo.</li>
-</ul>
-
+<ul><li>Si gioca offline. Il negozio usa la connessione per mostrare i prezzi e gestire i contributi facoltativi.</li><li>Non ha account, pubblicità o statistiche d'uso.</li><li>Non chiede la posizione, i contatti, la fotocamera, il microfono o i file del dispositivo.</li></ul>
 <h2>Che cosa resta sul tuo dispositivo</h2>
 <p>Il gioco salva sul telefono o sul tablet, e solo lì, i tuoi progressi (livelli completati, timbri, migliori risultati) e le impostazioni (lingua, vibrazione, volumi, tutorial già visti, croce direzionale). Questi dati non arrivano a noi né ad altri.</p>
 <p>Su Android il gioco non usa il backup automatico, quindi i dati non vengono copiati nel tuo account Google. Su iPhone e iPad fanno parte del backup del dispositivo (iCloud o computer), se l'hai attivato, come i dati delle altre app: restano tuoi e non arrivano a noi.</p>
 <p>Puoi cancellarli quando vuoi con «Azzera i progressi» nelle impostazioni del gioco, oppure disinstallando il gioco.</p>
-
 <h2>Permessi</h2>
 <p>Su Android il gioco usa il permesso di vibrazione per far sentire le pieghe. Google Play Billing aggiunge i permessi di fatturazione, accesso a internet e stato della rete per gli acquisti facoltativi. La vibrazione si spegne nelle impostazioni del gioco.</p>
-
 <h2>Contributi facoltativi, Google Play e App Store</h2>
 <p>Il gioco è gratuito. Puoi sostenere lo sviluppo dai Crediti con un acquisto facoltativo. <a href="https://policies.google.com/privacy">Google Play</a> e <a href="https://www.apple.com/legal/privacy/">Apple</a> gestiscono i pagamenti secondo le proprie informative. L'app usa lo stato e il riferimento dell'acquisto per confermare il versamento e mostrare il ringraziamento. I dati della carta sono gestiti dallo store. Da Google e Apple riceviamo i dati sugli ordini e sulle vendite necessari per gestire vendite, rimborsi e obblighi fiscali.</p>
 <p>Se nelle impostazioni del dispositivo hai scelto di condividere i dati di diagnostica con Google, o su iPhone e iPad con gli sviluppatori delle app, Google o Apple possono mostrarci rapporti anonimi sugli arresti anomali del gioco. Li usiamo solo per correggere errori.</p>
-
 <h2>Versioni di prova</h2>
 <p>Se provi una versione di prova del gioco con TestFlight di Apple o con i test di Google Play, quei servizi ci mostrano i dati che servono alla prova: per esempio l'indirizzo email con cui sei stato invitato, il modello del dispositivo, i rapporti sugli arresti anomali e i commenti e le schermate che scegli di mandarci. Li usiamo solo per migliorare il gioco; Apple e Google li trattano secondo le proprie informative.</p>
-
 <h2>Bambini</h2>
 <p>Le stesse regole si applicano a tutti i giocatori, inclusi i bambini.</p>
-
 <h2>Modifiche</h2>
 <p>Se il gioco cambierà il modo in cui usa i dati, questa pagina sarà aggiornata prima, con la nuova data in alto.</p>
-
 <h2>Contatti</h2>
-<p>Per domande su questa informativa scrivi a <a href="mailto:developer.eneagames@gmail.com">developer.eneagames@gmail.com</a>. Il titolare è Enea Reci (Reci Technologies).</p>
+<p>Per domande su questa informativa scrivi a <a href="mailto:info@recitechnologies.it">info@recitechnologies.it</a>. Il titolare del trattamento è Enea Reci, con la ditta individuale RECI ENEA (nome commerciale Reci Technologies), partita IVA 13546960017.</p>
 </section>
-
-<hr>
-
-<section id="en" lang="en">
-<h1>Foldline Courier — Privacy policy</h1>
-<p class="date">Last updated: 21 November 2026</p>
-
+<section id="en" lang="en" data-lingua="en">
+<p class="data">Last updated: 24 December 2026</p>
 <p>Foldline Courier is a game by Reci Technologies, for iPhone, iPad and Android. <strong>Progress and settings are saved on your device.</strong> Optional tips are handled by your device's store.</p>
-
 <h2>What the game does not do</h2>
-<ul>
-	<li>Gameplay works offline. The store uses an internet connection to show prices and handle optional tips.</li>
-	<li>It has no accounts, ads or usage analytics.</li>
-	<li>It does not ask for your location, contacts, camera, microphone or files.</li>
-</ul>
-
+<ul><li>Gameplay works offline. The store uses an internet connection to show prices and handle optional tips.</li><li>It has no accounts, ads or usage analytics.</li><li>It does not ask for your location, contacts, camera, microphone or files.</li></ul>
 <h2>What stays on your device</h2>
 <p>The game saves your progress (completed levels, stamps, best results) and your settings (language, vibration, volumes, tutorials already seen, direction pad) on your phone or tablet, and only there. This data never reaches us or anyone else.</p>
 <p>On Android the game does not use automatic backup, so the data is not copied to your Google account. On iPhone and iPad it is part of the device backup (iCloud or computer), if you turned it on, like the data of any other app: it stays yours and never reaches us.</p>
 <p>You can delete it at any time with “Reset progress” in the game's settings, or by uninstalling the game.</p>
-
 <h2>Permissions</h2>
 <p>On Android the game uses vibration permission so you can feel the folds. Google Play Billing adds billing, internet access and network state permissions for optional purchases. You can turn vibration off in the game's settings.</p>
-
 <h2>Optional tips, Google Play and the App Store</h2>
 <p>The game is free. You can support development through an optional purchase in Credits. <a href="https://policies.google.com/privacy">Google Play</a> and <a href="https://www.apple.com/legal/privacy/">Apple</a> process payments under their own privacy policies. The app uses the purchase status and reference to confirm the payment and display a thank-you. The store handles payment card details. From Google and Apple we receive the order and sales information needed for sales, refunds and taxes.</p>
 <p>If you chose in your device's settings to share diagnostic data with Google, or on iPhone and iPad with app developers, Google or Apple may show us anonymous crash reports for the game. We use them only to fix bugs.</p>
-
 <h2>Test versions</h2>
 <p>If you try a test version of the game with Apple's TestFlight or Google Play testing, those services show us the data the test needs: for example the email address you were invited with, your device model, crash reports, and the comments and screenshots you choose to send us. We use them only to improve the game; Apple and Google handle them under their own privacy policies.</p>
-
 <h2>Children</h2>
 <p>The same practices apply to all players, including children.</p>
-
 <h2>Changes</h2>
 <p>If the game ever changes how it uses data, this page will be updated first, with the new date at the top.</p>
-
 <h2>Contact</h2>
-<p>For questions about this policy, write to <a href="mailto:developer.eneagames@gmail.com">developer.eneagames@gmail.com</a>. The data controller is Enea Reci (Reci Technologies).</p>
+<p>For questions about this policy, write to <a href="mailto:info@recitechnologies.it">info@recitechnologies.it</a>. The data controller is Enea Reci, trading as Reci Technologies (RECI ENEA, sole proprietorship, Italy), VAT number IT13546960017.</p>
 </section>
-
+</main>
+<footer>
+<div class="largo" lang="it" data-lingua="it"><h2>Chi pubblica il gioco</h2><dl><dt>Reci Technologies</dt><dd>RECI ENEA, ditta individuale</dd><dt>Partita IVA</dt><dd>13546960017</dd><dt>Email</dt><dd><a href="mailto:info@recitechnologies.it">info@recitechnologies.it</a></dd><dt>Telefono</dt><dd><a href="tel:+393500152440">+39 350 015 2440</a></dd><dt>Sito</dt><dd><a href="https://www.recitechnologies.it/giochi">www.recitechnologies.it</a></dd></dl><p><a href="https://www.recitechnologies.it/note-legali">Dati completi della ditta</a></p></div>
+<div class="largo" lang="en" data-lingua="en"><h2>Who publishes the game</h2><dl><dt>Reci Technologies</dt><dd>RECI ENEA, sole proprietorship, Italy</dd><dt>VAT number</dt><dd>IT13546960017</dd><dt>Email</dt><dd><a href="mailto:info@recitechnologies.it">info@recitechnologies.it</a></dd><dt>Phone</dt><dd><a href="tel:+393500152440">+39 350 015 2440</a></dd><dt>Website</dt><dd><a href="https://www.recitechnologies.it/giochi">www.recitechnologies.it</a></dd></dl><p><a href="https://www.recitechnologies.it/note-legali">Full company details</a></p></div>
+</footer>
+<script>(function(){var v={it:1,en:1};function m(l){document.documentElement.lang=l;
+document.querySelectorAll('[data-lingua]').forEach(function(e){e.hidden=e.dataset.lingua!==l});
+document.querySelectorAll('[data-scegli]').forEach(function(a){if(a.dataset.scegli===l)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')});
+document.querySelectorAll('[data-porta]').forEach(function(a){a.href=a.dataset.porta+'#'+l})}
+function s(){var h=location.hash.slice(1);return v[h]?h:((navigator.language||'en').slice(0,2)==='it'?'it':'en')}
+document.querySelectorAll('[data-scegli]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();history.replaceState(null,'','#'+a.dataset.scegli);m(a.dataset.scegli)})});
+addEventListener('hashchange',function(){m(s())});m(s())})();</script>
 </body>
 </html>
